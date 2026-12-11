@@ -13,9 +13,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Restart required: your laptop is fine \u2014 it's your career that "
-    "needs restarting. Your pitch deck dies in 10 minutes, client already "
-    "on Zoom. [Restart]"
+    "Restart required to install updates. I waited until you typed the "
+    "last line of your wedding vows. Romantic, right? [Restart now]"
 )
 
 

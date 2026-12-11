@@ -29,27 +29,35 @@ Gate: 1–199 characters, no trailing newline. All 12 pass.
   setup only as background; its punchline is the popup reading the tabs
   and picking a favourite.
 
-## Final: V02
+## Final: V01 (promoted by jury, 11 Dec 2026)
 
-> Restart required: your laptop is fine — it's your career that needs restarting. Your pitch deck dies in 10 minutes, client already on Zoom. [Restart]
+> Restart required to install updates. I waited until you typed the last line of your wedding vows. Romantic, right? [Restart now]
 
 Why it wins the pairwise duels:
 
 1. **On-topic:** a restart popup, in the popup's own voice, interrupting
    work mid-flight. No drift.
-2. **Wit:** the reversal — the laptop is fine, the career is what reboots —
-   lands in the first clause, before the reader can brace.
-3. **Painfully realistic:** a pitch deck, a client already on Zoom. Anyone
-   who has presented remotely has felt this exact dread.
-4. **Timing:** ten minutes left, client already waiting. The worst moment,
-   named to the minute.
-5. **Specificity:** pitch deck, 10 minutes, Zoom — three concrete details,
+2. **Wit:** "Romantic, right?" is the sharpest punchline in the set —
+   the popup calls its own sabotage romantic.
+3. **Painfully realistic:** a wedding vow, typed just now. Anyone who has
+   typed something irreplaceable has felt this exact dread.
+4. **Timing:** the last line, typed just now — the worst moment, live,
+   once in a lifetime. No countdown, no "in 10 minutes".
+5. **Specificity:** wedding vows, the last line — two concrete details,
    no generic "unsaved work".
 
-Nearest rivals: V11 has the wittier callback ("I do") but no worst moment
-and weaker stakes; V07 has the timing but no twist; V03 has the sharpest
-clock but a narrower scene (thesis at 3 a.m. vs. a live client); V12 has
-the body detail (fingers still on the keyboard) but its sting — "still
-not sorry" — is attitude without a consequence. V02 is the only variant
-that scores on all five criteria at once, and at 149 characters it stays
-short enough to win the byte tie-break.
+It beats V02 (margin 2), V03 (margin 1) and V06 (margin 2) pairwise.
+At 128 characters it is also the shortest of the top variants, winning
+the byte tie-break. V02 was the previous final (149 characters); the jury
+(11 Dec 2026) scored it 77% but found it loses pairwise to V01, V03 and
+V06, so V01 was promoted verbatim.
+
+## Previous final: V02 (superseded)
+
+> Restart required: your laptop is fine — it's your career that needs restarting. Your pitch deck dies in 10 minutes, client already on Zoom. [Restart]
+
+Why it scored well but lost: its opening reversal is strong, but the
+second sentence is scene-setting, not a second joke ("dies in 10 minutes"
+is awkward, and a client already on Zoom means the pitch is happening
+now, not in 10 minutes). Countdown timing loses to a mid-action
+interruption, and 149 characters loses the tie-break to V01's 128.

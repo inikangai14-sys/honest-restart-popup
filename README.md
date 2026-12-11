@@ -8,13 +8,14 @@ One line. One popup. Zero mercy.
 
 ## The entry
 
-> Restart required: your laptop is fine — it's your career that needs restarting. Your pitch deck dies in 10 minutes, client already on Zoom. [Restart]
+> Restart required to install updates. I waited until you typed the last line of your wedding vows. Romantic, right? [Restart now]
 
-149 characters, no trailing newline. The popup doesn't apologize for the
-restart — it confesses the restart was never about the laptop. The work
-that dies is named (pitch deck), the worst moment is named (ten minutes
-left, client already on Zoom), and the reversal lands the joke: the
-machine is fine, your career is the thing being rebooted.
+128 characters, no trailing newline. The popup doesn't apologize for the
+restart — it confesses it waited for the worst possible moment on purpose.
+The work that dies is named (the last line of your wedding vows), the worst
+moment is named (a once-in-a-lifetime line, typed just now), and the
+punchline lands the joke: "Romantic, right?" — the machine is the one
+being romantic, and you are the one being rebooted.
 
 ## Run
 
@@ -29,9 +30,12 @@ Stdlib only, deterministic: repeated runs produce byte-identical output.
 
 Twelve variants were drafted and counted (see `VARIANTS.md`): reversals,
 a ransom-note frame, an accountant popup, a 3 a.m. thesis, a demo on the
-projector. This one won because it scores on every judge criterion at once:
-on-topic popup, instant wit via reversal, painfully realistic stakes,
-the worst possible timing, and concrete named details — in 149 characters.
+projector. This one won the jury's pairwise duels because it scores on
+every judge criterion at once: on-topic popup, instant wit via the
+"Romantic, right?" punchline, painfully realistic stakes, the worst
+possible timing (the last line of wedding vows, typed just now), and
+concrete named details — in 128 characters, the shortest of the top
+variants, which also wins the tie-break.
 
 ## License
 
